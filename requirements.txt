@@ -1,0 +1,9 @@
+# Core
+langgraph>=0.2.0
+langchain-core>=0.3.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Model providers (install the one you need)
+langchain-aws>=0.2.0        # For AWS Bedrock (production)
+langchain-anthropic>=0.3.0  # For direct Anthropic API (local dev)
